@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster - Test Your Knowledge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Quiz<span>Master</span></h1>
+        <p>Challenge Your Knowledge 🚀</p>
+    </header>
+
+    <!-- START SCREEN -->
+    <section id="start-screen" class="card">
+        <div class="emoji">🎯</div>
+        <h2>Welcome to QuizMaster!</h2>
+        <p>Test your web development skills.</p>
+
+        <input type="text" id="username" placeholder="Enter your name">
+
+        <select id="category">
+            <option value="All">All Topics</option>
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="JavaScript">JavaScript</option>
+        </select>
+
+        <button id="start-btn">Start Quiz →</button>
+    </section>
+
+    <!-- QUIZ SCREEN -->
+    <section id="quiz-screen" class="card hidden">
+
+        <div class="top">
+            <span id="welcome"></span>
+            <span id="question-number"></span>
+        </div>
+
+        <div class="progress-info">
+            <span>Progress</span>
+            <span id="progress-text">0%</span>
+        </div>
+
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+
+        <span id="category-label" class="category-label"></span>
+
+        <h2 id="question"></h2>
+
+        <div id="answers"></div>
+
+        <button id="hint-btn" class="hint-btn">💡 Show Hint</button>
+        <p id="hint" class="hint hidden"></p>
+
+        <div id="feedback" class="feedback hidden"></div>
+
+        <div class="navigation">
+            <button id="prev-btn" class="secondary">← Previous</button>
+            <button id="next-btn">Next →</button>
+        </div>
+
+    </section>
+
+    <!-- RESULT SCREEN -->
+    <section id="result-screen" class="card hidden">
+
+        <div class="emoji">🏆</div>
+        <h2>Quiz Completed!</h2>
+        <p id="result-message"></p>
+
+        <div class="score-circle">
+            <span id="percentage">0%</span>
+        </div>
+
+        <div class="stats">
+            <div>
+                <h3 id="correct">0</h3>
+                <p>Correct</p>
+            </div>
+            <div>
+                <h3 id="wrong">0</h3>
+                <p>Wrong</p>
+            </div>
+            <div>
+                <h3 id="total">0</h3>
+                <p>Total</p>
+            </div>
+        </div>
+
+        <h3 class="review-title">Answer Review</h3>
+        <div id="review"></div>
+
+        <button id="restart-btn">↻ Play Again</button>
+
+    </section>
+
+    <footer>
+        Made with ❤️ using HTML, CSS & JavaScript
+    </footer>
+
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
