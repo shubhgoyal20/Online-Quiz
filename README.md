@@ -1,10 +1,18 @@
 # Online Quiz Application
 
-## About the Project
+## 🌐 Live Website
 
-Online Quiz Application is a web-based quiz platform developed using HTML, CSS, and JavaScript. It allows users to test their knowledge of HTML, CSS, and JavaScript through interactive multiple-choice questions.
+**Visit the Online Quiz Application:**
 
-## Features
+[Click Here to Open Online Quiz](http://online-quiz-event.s3-website-us-east-1.amazonaws.com)
+
+## 📌 About the Project
+
+Online Quiz Application is an interactive web-based quiz platform developed using HTML, CSS, and JavaScript. It allows users to test their knowledge of HTML, CSS, and JavaScript through multiple-choice questions.
+
+The project is hosted on **Amazon Web Services (AWS) S3 Static Website Hosting**.
+
+## ✨ Features
 
 - User name input before starting the quiz
 - Category selection (HTML, CSS, JavaScript, or All)
@@ -17,35 +25,56 @@ Online Quiz Application is a web-based quiz platform developed using HTML, CSS, 
 - Answer review after completing the quiz
 - Restart quiz option
 
-## Technologies Used
+## 🛠️ Technologies Used
 
-- HTML5 – Structure of the application
-- CSS3 – Styling and responsive design
-- JavaScript – Quiz logic and interactivity
+- **HTML5** – Structure of the application
+- **CSS3** – Styling and responsive design
+- **JavaScript** – Quiz functionality and interactivity
+- **AWS S3** – Static website hosting
+- **Git & GitHub** – Version control and project repository
 
-## Project Structure
+## 📂 Project Structure
 
+```text
 Online-Quiz/
 │
 ├── index.html
 ├── style.css
 ├── script.js
-└── README.md
+├── README.md
+└── .gitignore
+```
 
-## How to Run
+## 🚀 How to Run Locally
 
-1. Download or clone the project.
+1. Clone this repository.
 2. Open the project folder in Visual Studio Code.
-3. Open the index.html file in your browser.
-4. Enter your name.
-5. Select a quiz category.
-6. Click on Start Quiz to begin.
+3. Open `index.html` in your browser.
+4. Enter your name and select a quiz category.
+5. Click on Start Quiz to begin.
 
-## Objective
+## ☁️ AWS S3 Hosting
 
-The objective of this project is to develop an interactive quiz application and understand the fundamentals of web development using HTML, CSS, and JavaScript.
+This project is deployed using Amazon S3 Static Website Hosting.
 
-## Future Improvements
+**Live Website URL:**
+
+http://online-quiz-event.s3-website-us-east-1.amazonaws.com
+
+### AWS Deployment Steps
+
+1. Create an S3 bucket.
+2. Upload the project files (`index.html`, `style.css`, and `script.js`).
+3. Enable Static Website Hosting.
+4. Set `index.html` as the index document.
+5. Configure the required bucket permissions for public website access.
+6. Access the website using the S3 website endpoint.
+
+## 🎯 Objective
+
+The objective of this project is to develop an interactive quiz application and understand the fundamentals of web development and cloud hosting.
+
+## 🔮 Future Improvements
 
 - Add more questions and categories.
 - Add a timer for each quiz.
@@ -53,10 +82,14 @@ The objective of this project is to develop an interactive quiz application and 
 - Add a leaderboard.
 - Improve the user interface.
 
-## Conclusion
+## 👨‍💻 Author
 
-This project demonstrates the use of HTML, CSS, and JavaScript to create an interactive and user-friendly online quiz application.
+**Shubh Goyal**
+
+## 📄 Conclusion
+
+This project demonstrates the use of HTML, CSS, JavaScript, and AWS S3 to build and deploy an interactive online quiz application.
 
 ---
 
-**Developed as part of the Web Designing with Cloud Foundations Project.**
+**Project: Web Designing with Cloud Foundations**
